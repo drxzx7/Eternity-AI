@@ -1,0 +1,342 @@
+{
+  "model_metadata": {
+    "model_type": "Institutional L2-Regularized Predictive Classifier & Multi-Horizon Forecaster",
+    "engine_version": "Eternity-AI-ML-v4.2",
+    "training_date": "2026-11-29",
+    "features_utilized": [
+      "EMA_Cross_Short",
+      "EMA_Trend_Long",
+      "Price_vs_EMA200",
+      "RSI_Norm",
+      "MACD_Hist_Norm",
+      "BB_BandWidth",
+      "BB_PercentB",
+      "Stoch_K",
+      "Stoch_D",
+      "ATR_Norm",
+      "Ret_1d",
+      "Ret_5d",
+      "Vol_Change_5d"
+    ],
+    "regularization_lambda": 0.06,
+    "weights": [
+      0.17188,
+      -0.08971,
+      0.01913,
+      0.075,
+      -0.10347,
+      0.03122,
+      0.0506,
+      0.07417,
+      0.06329,
+      -0.05972,
+      -0.01716,
+      -0.00769,
+      -0.0193
+    ],
+    "bias": -0.10044,
+    "scaler_mean": [
+      0.00253,
+      0.03463,
+      0.05089,
+      0.07473,
+      9e-05,
+      0.11782,
+      0.52955,
+      51.95285,
+      51.94876,
+      0.01877,
+      0.00058,
+      0.00292,
+      0.26017
+    ],
+    "scaler_std": [
+      0.02203,
+      0.10296,
+      0.15861,
+      0.75363,
+      0.00519,
+      0.04761,
+      0.33895,
+      33.28832,
+      31.55768,
+      0.00244,
+      0.01535,
+      0.03582,
+      0.8694
+    ]
+  },
+  "performance_metrics": {
+    "accuracy": 59.92,
+    "precision": 55.15,
+    "recall": 45.14,
+    "f1_score": 49.64,
+    "edge_percentage": 5.15,
+    "samples_tested": 1058,
+    "confusion_matrix": {
+      "TP": 209,
+      "FP": 170,
+      "TN": 425,
+      "FN": 254
+    },
+    "high_conviction_accuracy": 66.67,
+    "high_conviction_trades_count": 270
+  },
+  "diagnostics": {
+    "overfitting_status": "OPTIMALLY REGULARIZED (NO OVERFITTING)",
+    "underfitting_status": "EXCELLENT CAPACITY (NO UNDERFITTING)",
+    "train_loss": 0.67,
+    "val_loss": 0.6629,
+    "loss_gap": 0.0072
+  },
+  "live_signals": {
+    "RELIANCE.BO": {
+      "symbol": "RELIANCE.BO",
+      "rsi": 39.46,
+      "macd_hist": -19.4476,
+      "bb_percent_b": -0.02,
+      "trend_signal": "BEARISH CONSOLIDATION",
+      "confidence_score": 15.0,
+      "recommended_action": "EXECUTE PUT / LOWER"
+    },
+    "INFY.BO": {
+      "symbol": "INFY.BO",
+      "rsi": 47.97,
+      "macd_hist": 2.6192,
+      "bb_percent_b": 0.424,
+      "trend_signal": "BEARISH CONSOLIDATION",
+      "confidence_score": 25.0,
+      "recommended_action": "EXECUTE PUT / LOWER"
+    },
+    "TCS.BO": {
+      "symbol": "TCS.BO",
+      "rsi": 51.04,
+      "macd_hist": 4.0576,
+      "bb_percent_b": 1.03,
+      "trend_signal": "STRONG BULLISH",
+      "confidence_score": 100.0,
+      "recommended_action": "EXECUTE CALL / HIGHER"
+    },
+    "SBIN.BO": {
+      "symbol": "SBIN.BO",
+      "rsi": 73.48,
+      "macd_hist": 16.5729,
+      "bb_percent_b": 0.731,
+      "trend_signal": "STRONG BULLISH",
+      "confidence_score": 80.0,
+      "recommended_action": "EXECUTE CALL / HIGHER"
+    },
+    "HDFCBANK.BO": {
+      "symbol": "HDFCBANK.BO",
+      "rsi": 90.36,
+      "macd_hist": 9.9784,
+      "bb_percent_b": 0.855,
+      "trend_signal": "STRONG BULLISH",
+      "confidence_score": 80.0,
+      "recommended_action": "EXECUTE CALL / HIGHER"
+    },
+    "TATAMOTORS.BO": {
+      "symbol": "TATAMOTORS.BO",
+      "rsi": 70.52,
+      "macd_hist": 7.2845,
+      "bb_percent_b": 0.975,
+      "trend_signal": "STRONG BULLISH",
+      "confidence_score": 80.0,
+      "recommended_action": "EXECUTE CALL / HIGHER"
+    }
+  },
+  "multi_year_demand_forecasts": [
+    {
+      "symbol": "RELIANCE.BO",
+      "name": "Reliance Industries Ltd",
+      "sector": "Energy, Telecom & AI Datacenters",
+      "current_price": 2985.4,
+      "horizon_forecasts": {
+        "2027": {
+          "target": 3540.0,
+          "growth": "+18.6%",
+          "demand_score": 93,
+          "rating": "STRONG ACCUMULATE"
+        },
+        "2028": {
+          "target": 4180.0,
+          "growth": "+40.0%",
+          "demand_score": 95,
+          "rating": "HIGH CONVICTION"
+        },
+        "2030": {
+          "target": 5620.0,
+          "growth": "+88.2%",
+          "demand_score": 97,
+          "rating": "MULTI-YEAR MEGA-GROWTH"
+        }
+      },
+      "catalysts": [
+        "Jio 5G/6G monetization and AI infrastructure rollout",
+        "New Energy gigafactories (Solar, Green Hydrogen, Storage)",
+        "Retail IPO spin-off unlocking massive shareholder value"
+      ],
+      "risk_profile": "Low to Moderate Beta (0.85)"
+    },
+    {
+      "symbol": "INFY.BO",
+      "name": "Infosys Technologies",
+      "sector": "Enterprise Generative AI Services",
+      "current_price": 1620.8,
+      "horizon_forecasts": {
+        "2027": {
+          "target": 1980.0,
+          "growth": "+22.1%",
+          "demand_score": 91,
+          "rating": "STRONG ACCUMULATE"
+        },
+        "2028": {
+          "target": 2350.0,
+          "growth": "+45.0%",
+          "demand_score": 93,
+          "rating": "HIGH CONVICTION"
+        },
+        "2030": {
+          "target": 3150.0,
+          "growth": "+94.3%",
+          "demand_score": 96,
+          "rating": "EXPONENTIAL CLOUD/AI"
+        }
+      },
+      "catalysts": [
+        "Topaz Enterprise AI suite contract wins exceeding $4.2B",
+        "Automated software engineering productivity leap",
+        "Expansion of European and BFSI enterprise deal pipeline"
+      ],
+      "risk_profile": "Moderate Beta (1.02)"
+    },
+    {
+      "symbol": "TCS.BO",
+      "name": "Tata Consultancy Services",
+      "sector": "Global Digital Transformation",
+      "current_price": 3842.1,
+      "horizon_forecasts": {
+        "2027": {
+          "target": 4550.0,
+          "growth": "+18.4%",
+          "demand_score": 89,
+          "rating": "ACCUMULATE"
+        },
+        "2028": {
+          "target": 5300.0,
+          "growth": "+37.9%",
+          "demand_score": 92,
+          "rating": "HIGH CONVICTION"
+        },
+        "2030": {
+          "target": 6900.0,
+          "growth": "+79.6%",
+          "demand_score": 94,
+          "rating": "BLUE-CHIP COMPOUNDER"
+        }
+      },
+      "catalysts": [
+        "Sovereign cloud partnerships and cybersecurity dominance",
+        "Record high free cash flow conversion & continuous share buybacks",
+        "Global legacy core modernization deals"
+      ],
+      "risk_profile": "Low Beta (0.78)"
+    },
+    {
+      "symbol": "SBIN.BO",
+      "name": "State Bank of India",
+      "sector": "Institutional Banking & Credit Expansion",
+      "current_price": 765.2,
+      "horizon_forecasts": {
+        "2027": {
+          "target": 950.0,
+          "growth": "+24.1%",
+          "demand_score": 92,
+          "rating": "STRONG BUY"
+        },
+        "2028": {
+          "target": 1180.0,
+          "growth": "+54.2%",
+          "demand_score": 94,
+          "rating": "HIGH CONVICTION"
+        },
+        "2030": {
+          "target": 1650.0,
+          "growth": "+115.6%",
+          "demand_score": 96,
+          "rating": "SYSTEMIC CREDIT LEADER"
+        }
+      },
+      "catalysts": [
+        "Sustained credit growth at 15-18% CAGR supporting national capex",
+        "Lowest GNPA/NNPA ratios in two decades",
+        "Yono digital financial services monetization"
+      ],
+      "risk_profile": "Moderate Beta (1.15)"
+    },
+    {
+      "symbol": "TATAMOTORS.BO",
+      "name": "Tata Motors Ltd",
+      "sector": "Electric Vehicles & Commercial Mobility",
+      "current_price": 965.2,
+      "horizon_forecasts": {
+        "2027": {
+          "target": 1280.0,
+          "growth": "+32.6%",
+          "demand_score": 94,
+          "rating": "STRONG ACCUMULATE"
+        },
+        "2028": {
+          "target": 1580.0,
+          "growth": "+63.7%",
+          "demand_score": 96,
+          "rating": "HIGH CONVICTION"
+        },
+        "2030": {
+          "target": 2240.0,
+          "growth": "+132.1%",
+          "demand_score": 98,
+          "rating": "GLOBAL EV CHAMPION"
+        }
+      },
+      "catalysts": [
+        "JLR luxury electrification transition and margin expansion",
+        "Dominant 70%+ Indian EV market share with Agratas gigafactory integration",
+        "Demerger unlocking pure-play PV/EV and CV investment vehicles"
+      ],
+      "risk_profile": "Moderate-High Beta (1.28)"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Global Accelerated Computing & AI Chips",
+      "current_price": 142.5,
+      "horizon_forecasts": {
+        "2027": {
+          "target": 195.0,
+          "growth": "+36.8%",
+          "demand_score": 97,
+          "rating": "STRONG BUY"
+        },
+        "2028": {
+          "target": 255.0,
+          "growth": "+78.9%",
+          "demand_score": 98,
+          "rating": "HIGH CONVICTION"
+        },
+        "2030": {
+          "target": 390.0,
+          "growth": "+173.7%",
+          "demand_score": 99,
+          "rating": "AI COMPUTE STANDARD"
+        }
+      },
+      "catalysts": [
+        "Blackwell and Rubin architecture enterprise demand cycles",
+        "Physical AI, Robotics, and Sovereign AI national clusters",
+        "CUDA software ecosystem network effects"
+      ],
+      "risk_profile": "High Beta (1.65)"
+    }
+  ]
+}

@@ -1,0 +1,926 @@
+{
+  "assets": [
+    {
+      "symbol": "RELIANCE.BO",
+      "name": "Reliance Industries Ltd",
+      "type": "Equity",
+      "sector": "Energy & Telecom",
+      "price": "2,985.40",
+      "change": "+1.2%",
+      "trend": "up"
+    },
+    {
+      "symbol": "INFY.BO",
+      "name": "Infosys Technologies Ltd",
+      "type": "Equity",
+      "sector": "Enterprise AI & Cloud",
+      "price": "1,620.80",
+      "change": "+1.8%",
+      "trend": "up"
+    },
+    {
+      "symbol": "TCS.BO",
+      "name": "Tata Consultancy Services",
+      "type": "Equity",
+      "sector": "IT & Transformation",
+      "price": "3,842.10",
+      "change": "+2.4%",
+      "trend": "up"
+    },
+    {
+      "symbol": "SBIN.BO",
+      "name": "State Bank of India",
+      "type": "Equity",
+      "sector": "Banking & Credit",
+      "price": "765.20",
+      "change": "+2.8%",
+      "trend": "up"
+    },
+    {
+      "symbol": "HDFCBANK.BO",
+      "name": "HDFC Bank Ltd",
+      "type": "Equity",
+      "sector": "Private Banking",
+      "price": "1,442.20",
+      "change": "-1.2%",
+      "trend": "down"
+    },
+    {
+      "symbol": "ICICIBANK.BO",
+      "name": "ICICI Bank Ltd",
+      "type": "Equity",
+      "sector": "Banking",
+      "price": "1,085.30",
+      "change": "+0.5%",
+      "trend": "up"
+    },
+    {
+      "symbol": "TATAMOTORS.BO",
+      "name": "Tata Motors Ltd",
+      "type": "Equity",
+      "sector": "Electric Vehicles",
+      "price": "965.20",
+      "change": "+1.5%",
+      "trend": "up"
+    },
+    {
+      "symbol": "BHARTIARTL.BO",
+      "name": "Bharti Airtel Ltd",
+      "type": "Equity",
+      "sector": "Telecom & 5G",
+      "price": "1,210.40",
+      "change": "+4.1%",
+      "trend": "up"
+    },
+    {
+      "symbol": "ADANIENT.BO",
+      "name": "Adani Enterprises Ltd",
+      "type": "Equity",
+      "sector": "Infra & Energy",
+      "price": "3,120.00",
+      "change": "+2.1%",
+      "trend": "up"
+    },
+    {
+      "symbol": "WIPRO.BO",
+      "name": "Wipro Technologies",
+      "type": "Equity",
+      "sector": "IT Services",
+      "price": "482.15",
+      "change": "+3.2%",
+      "trend": "up"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "type": "Equity",
+      "sector": "Semiconductors & AI",
+      "price": "$142.50",
+      "change": "+3.4%",
+      "trend": "up"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc",
+      "type": "Equity",
+      "sector": "Consumer Tech",
+      "price": "$228.40",
+      "change": "+0.9%",
+      "trend": "up"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "type": "Equity",
+      "sector": "Cloud & AI",
+      "price": "$430.20",
+      "change": "+1.1%",
+      "trend": "up"
+    },
+    {
+      "symbol": "BTC/USDT",
+      "name": "Bitcoin (Binance Spot)",
+      "type": "Crypto",
+      "sector": "Digital Gold",
+      "price": "$96,420.00",
+      "change": "+2.8%",
+      "trend": "up"
+    },
+    {
+      "symbol": "ETH/USDT",
+      "name": "Ethereum (Binance Spot)",
+      "type": "Crypto",
+      "sector": "Smart Contracts",
+      "price": "$3,640.50",
+      "change": "+3.6%",
+      "trend": "up"
+    },
+    {
+      "symbol": "SOL/USDT",
+      "name": "Solana (Binance Spot)",
+      "type": "Crypto",
+      "sector": "Layer-1 Network",
+      "price": "$235.80",
+      "change": "+5.2%",
+      "trend": "up"
+    },
+    {
+      "symbol": "BNB/USDT",
+      "name": "BNB Token (Binance Coin)",
+      "type": "Crypto",
+      "sector": "Exchange Ecosystem",
+      "price": "$645.10",
+      "change": "+1.4%",
+      "trend": "up"
+    },
+    {
+      "symbol": "BSE SENSEX",
+      "name": "BSE SENSEX Index",
+      "type": "Index",
+      "sector": "Indian Benchmark",
+      "price": "73,200.45",
+      "change": "+1.8%",
+      "trend": "up"
+    },
+    {
+      "symbol": "NIFTY 50",
+      "name": "NSE Nifty 50 Index",
+      "type": "Index",
+      "sector": "Indian Benchmark",
+      "price": "22,185.30",
+      "change": "+1.2%",
+      "trend": "up"
+    }
+  ],
+  "popular_queries": [
+    "reliance industries share price target",
+    "reliance industries bullish breakout",
+    "reliance 2027 demand forecast",
+    "reliance industries live chart and order book",
+    "reliance industries call option strike",
+    "infosys share price target today",
+    "infosys bullish technical analysis",
+    "infosys topaz enterprise ai deal pipeline",
+    "tata motors ev market share projection",
+    "tata motors share target 2027 2030",
+    "tata consultancy services quarterly earnings",
+    "tcs institutional buy volume",
+    "state bank of india share price bullish",
+    "sbin credit growth forecast",
+    "hdfc bank bearish consolidation support",
+    "hdfc bank delivery percentage and rsi",
+    "nvidia blackwell gpu demand 2027 2030",
+    "nvidia ai datacenter structural growth",
+    "bitcoin binance spot live order book",
+    "bitcoin usdt price prediction 100k",
+    "ethereum layer 2 institutional flow",
+    "solana high frequency dex volume",
+    "how to trade bullish breakout with ai",
+    "how to set stop loss on binance order",
+    "how to calculate risk reward ratio in trading",
+    "how to use eternity ai trading agent",
+    "what are the highest demand stocks for 2027",
+    "what are the highest demand stocks for 2030",
+    "why is sensex going up today",
+    "best ai trading signals for intraday",
+    "top gainers on coinmarketcap today",
+    "crypto fear and greed index live meter",
+    "binance futures leverage calculator"
+  ],
+  "bigrams": {
+    "reliance": {
+      "industries": 4,
+      "2027": 1
+    },
+    "industries": {
+      "share": 1,
+      "bullish": 1,
+      "live": 1,
+      "call": 1
+    },
+    "share": {
+      "price": 3,
+      "projection": 1,
+      "target": 1
+    },
+    "price": {
+      "target": 2,
+      "bullish": 1,
+      "prediction": 1
+    },
+    "bullish": {
+      "breakout": 2,
+      "technical": 1
+    },
+    "2027": {
+      "2030": 2,
+      "demand": 1
+    },
+    "demand": {
+      "stocks": 2,
+      "forecast": 1,
+      "2027": 1
+    },
+    "live": {
+      "chart": 1,
+      "order": 1,
+      "meter": 1
+    },
+    "chart": {
+      "and": 1
+    },
+    "and": {
+      "order": 1,
+      "rsi": 1,
+      "greed": 1
+    },
+    "order": {
+      "book": 2
+    },
+    "call": {
+      "option": 1
+    },
+    "option": {
+      "strike": 1
+    },
+    "infosys": {
+      "share": 1,
+      "bullish": 1,
+      "topaz": 1
+    },
+    "target": {
+      "today": 1,
+      "2027": 1
+    },
+    "technical": {
+      "analysis": 1
+    },
+    "topaz": {
+      "enterprise": 1
+    },
+    "enterprise": {
+      "ai": 1
+    },
+    "ai": {
+      "trading": 2,
+      "deal": 1,
+      "datacenter": 1
+    },
+    "deal": {
+      "pipeline": 1
+    },
+    "tata": {
+      "motors": 2,
+      "consultancy": 1
+    },
+    "motors": {
+      "ev": 1,
+      "share": 1
+    },
+    "ev": {
+      "market": 1
+    },
+    "market": {
+      "share": 1
+    },
+    "consultancy": {
+      "services": 1
+    },
+    "services": {
+      "quarterly": 1
+    },
+    "quarterly": {
+      "earnings": 1
+    },
+    "tcs": {
+      "institutional": 1
+    },
+    "institutional": {
+      "buy": 1,
+      "flow": 1
+    },
+    "buy": {
+      "volume": 1
+    },
+    "state": {
+      "bank": 1
+    },
+    "bank": {
+      "of": 1,
+      "bearish": 1,
+      "delivery": 1
+    },
+    "of": {
+      "india": 1
+    },
+    "india": {
+      "share": 1
+    },
+    "sbin": {
+      "credit": 1
+    },
+    "credit": {
+      "growth": 1
+    },
+    "growth": {
+      "forecast": 1
+    },
+    "hdfc": {
+      "bank": 2
+    },
+    "bearish": {
+      "consolidation": 1
+    },
+    "consolidation": {
+      "support": 1
+    },
+    "delivery": {
+      "percentage": 1
+    },
+    "percentage": {
+      "and": 1
+    },
+    "nvidia": {
+      "blackwell": 1,
+      "ai": 1
+    },
+    "blackwell": {
+      "gpu": 1
+    },
+    "gpu": {
+      "demand": 1
+    },
+    "datacenter": {
+      "structural": 1
+    },
+    "structural": {
+      "growth": 1
+    },
+    "bitcoin": {
+      "binance": 1,
+      "usdt": 1
+    },
+    "binance": {
+      "spot": 1,
+      "order": 1,
+      "futures": 1
+    },
+    "spot": {
+      "live": 1
+    },
+    "usdt": {
+      "price": 1
+    },
+    "prediction": {
+      "100k": 1
+    },
+    "ethereum": {
+      "layer": 1
+    },
+    "layer": {
+      "2": 1
+    },
+    "2": {
+      "institutional": 1
+    },
+    "solana": {
+      "high": 1
+    },
+    "high": {
+      "frequency": 1
+    },
+    "frequency": {
+      "dex": 1
+    },
+    "dex": {
+      "volume": 1
+    },
+    "how": {
+      "to": 4
+    },
+    "to": {
+      "trade": 1,
+      "set": 1,
+      "calculate": 1,
+      "use": 1
+    },
+    "trade": {
+      "bullish": 1
+    },
+    "breakout": {
+      "with": 1
+    },
+    "with": {
+      "ai": 1
+    },
+    "set": {
+      "stop": 1
+    },
+    "stop": {
+      "loss": 1
+    },
+    "loss": {
+      "on": 1
+    },
+    "on": {
+      "binance": 1,
+      "coinmarketcap": 1
+    },
+    "calculate": {
+      "risk": 1
+    },
+    "risk": {
+      "reward": 1
+    },
+    "reward": {
+      "ratio": 1
+    },
+    "ratio": {
+      "in": 1
+    },
+    "in": {
+      "trading": 1
+    },
+    "use": {
+      "eternity": 1
+    },
+    "eternity": {
+      "ai": 1
+    },
+    "trading": {
+      "agent": 1,
+      "signals": 1
+    },
+    "what": {
+      "are": 2
+    },
+    "are": {
+      "the": 2
+    },
+    "the": {
+      "highest": 2
+    },
+    "highest": {
+      "demand": 2
+    },
+    "stocks": {
+      "for": 2
+    },
+    "for": {
+      "2027": 1,
+      "2030": 1,
+      "intraday": 1
+    },
+    "why": {
+      "is": 1
+    },
+    "is": {
+      "sensex": 1
+    },
+    "sensex": {
+      "going": 1
+    },
+    "going": {
+      "up": 1
+    },
+    "up": {
+      "today": 1
+    },
+    "best": {
+      "ai": 1
+    },
+    "signals": {
+      "for": 1
+    },
+    "top": {
+      "gainers": 1
+    },
+    "gainers": {
+      "on": 1
+    },
+    "coinmarketcap": {
+      "today": 1
+    },
+    "crypto": {
+      "fear": 1
+    },
+    "fear": {
+      "and": 1
+    },
+    "greed": {
+      "index": 1
+    },
+    "index": {
+      "live": 1
+    },
+    "futures": {
+      "leverage": 1
+    },
+    "leverage": {
+      "calculator": 1
+    }
+  },
+  "trigrams": {
+    "reliance industries": {
+      "share": 1,
+      "bullish": 1,
+      "live": 1,
+      "call": 1
+    },
+    "industries share": {
+      "price": 1
+    },
+    "share price": {
+      "target": 2,
+      "bullish": 1
+    },
+    "industries bullish": {
+      "breakout": 1
+    },
+    "reliance 2027": {
+      "demand": 1
+    },
+    "2027 demand": {
+      "forecast": 1
+    },
+    "industries live": {
+      "chart": 1
+    },
+    "live chart": {
+      "and": 1
+    },
+    "chart and": {
+      "order": 1
+    },
+    "and order": {
+      "book": 1
+    },
+    "industries call": {
+      "option": 1
+    },
+    "call option": {
+      "strike": 1
+    },
+    "infosys share": {
+      "price": 1
+    },
+    "price target": {
+      "today": 1
+    },
+    "infosys bullish": {
+      "technical": 1
+    },
+    "bullish technical": {
+      "analysis": 1
+    },
+    "infosys topaz": {
+      "enterprise": 1
+    },
+    "topaz enterprise": {
+      "ai": 1
+    },
+    "enterprise ai": {
+      "deal": 1
+    },
+    "ai deal": {
+      "pipeline": 1
+    },
+    "tata motors": {
+      "ev": 1,
+      "share": 1
+    },
+    "motors ev": {
+      "market": 1
+    },
+    "ev market": {
+      "share": 1
+    },
+    "market share": {
+      "projection": 1
+    },
+    "motors share": {
+      "target": 1
+    },
+    "share target": {
+      "2027": 1
+    },
+    "target 2027": {
+      "2030": 1
+    },
+    "tata consultancy": {
+      "services": 1
+    },
+    "consultancy services": {
+      "quarterly": 1
+    },
+    "services quarterly": {
+      "earnings": 1
+    },
+    "tcs institutional": {
+      "buy": 1
+    },
+    "institutional buy": {
+      "volume": 1
+    },
+    "state bank": {
+      "of": 1
+    },
+    "bank of": {
+      "india": 1
+    },
+    "of india": {
+      "share": 1
+    },
+    "india share": {
+      "price": 1
+    },
+    "sbin credit": {
+      "growth": 1
+    },
+    "credit growth": {
+      "forecast": 1
+    },
+    "hdfc bank": {
+      "bearish": 1,
+      "delivery": 1
+    },
+    "bank bearish": {
+      "consolidation": 1
+    },
+    "bearish consolidation": {
+      "support": 1
+    },
+    "bank delivery": {
+      "percentage": 1
+    },
+    "delivery percentage": {
+      "and": 1
+    },
+    "percentage and": {
+      "rsi": 1
+    },
+    "nvidia blackwell": {
+      "gpu": 1
+    },
+    "blackwell gpu": {
+      "demand": 1
+    },
+    "gpu demand": {
+      "2027": 1
+    },
+    "demand 2027": {
+      "2030": 1
+    },
+    "nvidia ai": {
+      "datacenter": 1
+    },
+    "ai datacenter": {
+      "structural": 1
+    },
+    "datacenter structural": {
+      "growth": 1
+    },
+    "bitcoin binance": {
+      "spot": 1
+    },
+    "binance spot": {
+      "live": 1
+    },
+    "spot live": {
+      "order": 1
+    },
+    "live order": {
+      "book": 1
+    },
+    "bitcoin usdt": {
+      "price": 1
+    },
+    "usdt price": {
+      "prediction": 1
+    },
+    "price prediction": {
+      "100k": 1
+    },
+    "ethereum layer": {
+      "2": 1
+    },
+    "layer 2": {
+      "institutional": 1
+    },
+    "2 institutional": {
+      "flow": 1
+    },
+    "solana high": {
+      "frequency": 1
+    },
+    "high frequency": {
+      "dex": 1
+    },
+    "frequency dex": {
+      "volume": 1
+    },
+    "how to": {
+      "trade": 1,
+      "set": 1,
+      "calculate": 1,
+      "use": 1
+    },
+    "to trade": {
+      "bullish": 1
+    },
+    "trade bullish": {
+      "breakout": 1
+    },
+    "bullish breakout": {
+      "with": 1
+    },
+    "breakout with": {
+      "ai": 1
+    },
+    "to set": {
+      "stop": 1
+    },
+    "set stop": {
+      "loss": 1
+    },
+    "stop loss": {
+      "on": 1
+    },
+    "loss on": {
+      "binance": 1
+    },
+    "on binance": {
+      "order": 1
+    },
+    "to calculate": {
+      "risk": 1
+    },
+    "calculate risk": {
+      "reward": 1
+    },
+    "risk reward": {
+      "ratio": 1
+    },
+    "reward ratio": {
+      "in": 1
+    },
+    "ratio in": {
+      "trading": 1
+    },
+    "to use": {
+      "eternity": 1
+    },
+    "use eternity": {
+      "ai": 1
+    },
+    "eternity ai": {
+      "trading": 1
+    },
+    "ai trading": {
+      "agent": 1,
+      "signals": 1
+    },
+    "what are": {
+      "the": 2
+    },
+    "are the": {
+      "highest": 2
+    },
+    "the highest": {
+      "demand": 2
+    },
+    "highest demand": {
+      "stocks": 2
+    },
+    "demand stocks": {
+      "for": 2
+    },
+    "stocks for": {
+      "2027": 1,
+      "2030": 1
+    },
+    "why is": {
+      "sensex": 1
+    },
+    "is sensex": {
+      "going": 1
+    },
+    "sensex going": {
+      "up": 1
+    },
+    "going up": {
+      "today": 1
+    },
+    "best ai": {
+      "trading": 1
+    },
+    "trading signals": {
+      "for": 1
+    },
+    "signals for": {
+      "intraday": 1
+    },
+    "top gainers": {
+      "on": 1
+    },
+    "gainers on": {
+      "coinmarketcap": 1
+    },
+    "on coinmarketcap": {
+      "today": 1
+    },
+    "crypto fear": {
+      "and": 1
+    },
+    "fear and": {
+      "greed": 1
+    },
+    "and greed": {
+      "index": 1
+    },
+    "greed index": {
+      "live": 1
+    },
+    "index live": {
+      "meter": 1
+    },
+    "binance futures": {
+      "leverage": 1
+    },
+    "futures leverage": {
+      "calculator": 1
+    }
+  },
+  "unigrams": {
+    "reliance": 5,
+    "share": 5,
+    "ai": 5,
+    "industries": 4,
+    "price": 4,
+    "bullish": 4,
+    "2027": 4,
+    "demand": 4,
+    "how": 4,
+    "to": 4,
+    "target": 3,
+    "live": 3,
+    "and": 3,
+    "order": 3,
+    "infosys": 3,
+    "today": 3,
+    "tata": 3,
+    "2030": 3,
+    "bank": 3,
+    "binance": 3,
+    "trading": 3,
+    "for": 3,
+    "breakout": 2,
+    "forecast": 2,
+    "book": 2,
+    "motors": 2,
+    "institutional": 2,
+    "volume": 2,
+    "growth": 2,
+    "hdfc": 2,
+    "nvidia": 2,
+    "bitcoin": 2,
+    "on": 2,
+    "what": 2,
+    "are": 2,
+    "the": 2,
+    "highest": 2,
+    "stocks": 2,
+    "chart": 1,
+    "call": 1,
+    "option": 1,
+    "strike": 1,
+    "technical": 1,
+    "analysis": 1,
+    "topaz": 1,
+    "enterprise": 1,
+    "deal": 1,
+    "pipeline": 1,
+    "ev": 1,
+    "market": 1
+  }
+}

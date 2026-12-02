@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+api/contact_inquiries.json
+api/price_alerts.json
+api/secure_settings.json
